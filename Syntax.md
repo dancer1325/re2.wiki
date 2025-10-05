@@ -31,13 +31,11 @@
     * `[]`
       * character class 
       * `[character1,character2,...]`
-    * `{}`
-      * specific repetitions
     * `^`
       * anchor | beginning of text / line
     * `$`
       * anchor | end of text / line
-  * 👀repetition operators -- `*+?` --👀 
+  * 👀repetition operators 👀 
     * `*` 
       * `someCharacter*`
         * \>= 0 repetitions of `someCharacter`
@@ -47,6 +45,9 @@
     * `?`
       * `someCharacter?`
         * 0 OR 1 repetition of `someCharacter`
+    * `{integerSpecificRepetitions}`
+      * `someCharacter{integerSpecificRepetitions}`
+        * `integerSpecificRepetitions` of `someCharacter`
 
 * operator precedence / 
   * weakest -- to -- strongest binding
